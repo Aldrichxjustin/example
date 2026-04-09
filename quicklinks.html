@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Links | Aldrich Justin Sala</title>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f0f2f5; /* Light grey background para lumitaw ang cards */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Terno sa index.html screenshot mo */
+        header {
+            background: linear-gradient(135deg, #011828 0%, #0984e3 100%);
+            padding: 60px 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 { 
+            margin: 0; 
+            font-size: 2.8rem; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3); 
+        }
+
+        /* Sticky Nav consistent across all pages */
+        nav {
+            background: #ffffff;
+            padding: 15px 0;
+            border-bottom: 2px solid #0984e3;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li { margin: 0 20px; }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #636e72;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: #0984e3; }
+
+        main {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 30px;
+            color: #011828;
+            font-size: 1.8rem;
+        }
+
+        .link-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* IMPROVED: Modern Button Links with Icons */
+        .btn-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 18px;
+            background-color: #f8f9fa;
+            color: #2d3436;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid #e0e0e0;
+            font-size: 1.1rem;
+        }
+
+        /* ADDED: Interaction feedback */
+        .btn-link:hover {
+            background-color: #0984e3;
+            color: white;
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 15px rgba(9, 132, 227, 0.2);
+            border-color: #0984e3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #b2bec3;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Connect with Me</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="quicklinks.html" style="color: #0984e3;">Quick Links</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Digital Footprint</h2>
+            <div class="link-container">
+                <a href="https://github.com/Aldrichxjustin" target="_blank" class="btn-link">
+                    📂 GitHub Projects
+                </a>
+                <a href="https://www.linkedin.com/in/aldrich-justin-sala-642b75383/" target="_blank" class="btn-link">
+                    💼 Professional LinkedIn
+                </a>
+                <a href="https://www.instagram.com/aldrichxjustin" target="_blank" class="btn-link">
+                    📸 Instagram Profile
+                </a>
+                <a href="mailto:aldrichjustin15@gmail.com" class="btn-link">
+                    ✉️ aldrichjustin15@gmail.com
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aldrich Justin Sala | Web Systems Lab Activity</p>
+    </footer>
+
+</body>
+</html>

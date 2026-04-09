@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Aldrich Justin Sala</title>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f0f2f5;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, #011828 0%, #0984e3 100%);
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 15px 0;
+            border-bottom: 2px solid #0984e3;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li { margin: 0 20px; }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #636e72;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: #0984e3; }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: #ffffff;
+            padding: 35px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .row-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .project-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .project-list li {
+            background: #f1f3f5;
+            margin: 12px 0;
+            padding: 18px;
+            border-radius: 12px;
+            border-left: 6px solid #0984e3;
+            font-weight: 500;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: all 0.25s ease;
+        }
+
+        .project-list li:hover {
+            background: #e3f2fd;
+            transform: translateX(6px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+        }
+
+        .project-list a {
+            text-decoration: none;
+            color: #2d3436;
+            display: block;
+        }
+
+.hobby-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.hobby-list li {
+    background: #f1f3f5;
+    margin: 12px 0;
+    padding: 18px;
+    border-radius: 12px;
+    border-left: 6px solid #00b894;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: all 0.25s ease;
+}
+
+.hobby-list li span {
+    background: linear-gradient(90deg, #00b894, #55efc4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hobby-list li:hover {
+    background: #dff9f1;
+    transform: translateX(6px);
+    box-shadow: 0 6px 15px rgba(172, 23, 23, 0.08);
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Aldrich Justin Sala</h1>
+        <p>Information Technology Student</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="quicklinks.html">Quick Links</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Welcome to My Digital Space</h2>
+            <p>I am an IT student at National University Manila with a passion for software development and emerging tech. When I'm not coding or studying web systems, you'll usually find me leveling up in-game.</p>
+        </section>
+
+        <div class="row-container">
+            <section id="Hobbies">
+                <h3>Hobbies</h3>
+                <ul class="hobby-list">
+                    <li> 👨‍💻 Coding and Development</li>
+                    <li> 🎮 Playing Video Games</li>
+                    <li> 🌍 Traveling New Places</li>
+                    <li> 👩🏻‍🍳 Cooking Food</li>
+                </ul>
+            </section>
+
+            <section id="Projects">
+                <h3>Recent Projects</h3>
+                <ul class="project-list">
+                    <li><a href="https://aldrichxjustin.github.io/websys-week1-Sala-Aldrich-Justin/" target="_blank"><strong>Week 1</strong> - Profile Page</a></li>
+                    <li><a href="https://aldrichxjustin.github.io/websys-week2-Sala-Aldrich-Justin/" target="_blank"><strong>Week 2</strong> - Hobbies Site</a></li>
+                    <li><a href="https://github.com/Herrsch00/BrainEXE" target="_blank"><strong>BrainEXE</strong> - App Project</a></li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Aldrich Justin Sala | Web Systems Lab Activity 3</p>
+    </footer>
+</body>
+</html>

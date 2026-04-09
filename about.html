@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Aldrich Justin Sala</title>
+    <style>
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f0f2f5;
+            margin: 0;
+        }
+
+        /* Terno sa index.html screenshot */
+        header {
+            background: linear-gradient(135deg, #011828 0%, #0984e3 100%);
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 { margin: 0; font-size: 3rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        header p { color: rgba(255,255,255,0.8); font-size: 1.2rem; }
+
+        nav {
+            background: #ffffff;
+            padding: 15px 0;
+            border-bottom: 2px solid #0984e3;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li { margin: 0 20px; }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #636e72;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover { color: #0984e3; }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* ADDED: Aangat nang kaunti pag tinutukan (terzo sa index cards) */
+        section {
+            background: #ffffff;
+            padding: 40px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        section:hover { transform: translateY(-5px); }
+
+        /* ADDED: Glowing blue border para sa profile pic mo */
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #0984e3;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 20px rgba(9, 132, 227, 0.3);
+        }
+
+        .bio-text {
+            text-align: justify;
+            color: #000000;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* IMPROVED: Ang Connect box ay naging professional "contact card" */
+        .contact-card {
+            background: #e1f5fe;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 6px solid #011828;
+            display: inline-block;
+            text-align: left;
+            margin-top: 15px;
+        }
+
+        .contact-card strong {
+            display: block;
+            margin-bottom: 10px;
+            color: #011828;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #b2bec3;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Who is Aldrich?</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html" style="color: #0984e3;">About Me</a></li>
+            <li><a href="quicklinks.html">Quick Links</a></li>
+         </ul>
+    </nav>
+
+    <main>
+        <section>
+            <img src="assets/me.png" alt="Aldrich Justin Sala" class="profile-img">
+            
+            <div class="bio-text">
+                <p>I am an IT student at National University Manila with a passion for software development and emerging tech. Currently, I am focusing on building my skills in Web Systems and Technologies, aiming to create clean and efficient digital solutions that make an impact.</p>
+            </div>
+
+            <div class="contact-card">
+                <strong>Connect Directly:</strong>
+                📧 aldrichjustin15@gmail.com<br>
+                📞 +63 961 034 6134
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aldrich Justin Sala | Web Systems Lab Activity</p>
+    </footer>
+
+</body>
+</html>
